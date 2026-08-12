@@ -1,0 +1,7 @@
+# Ignore heavy frame output and logs
+captured_frames/
+data_logs/*.csv
+*.glb
+__pycache__/
+*.pyc
+.DS_Store
