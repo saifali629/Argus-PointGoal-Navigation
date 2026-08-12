@@ -94,6 +94,7 @@ agent_state = self.sim.get_agent(0).get_state()
             self._prev_pos = pos
             self._prev_rot = [rot.w, rot.x, rot.y, rot.z]
 
+---
 
 ## 2. Autonomous PointGoal Vector Navigation Block
 
