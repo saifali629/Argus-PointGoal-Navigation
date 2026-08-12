@@ -1,4 +1,4 @@
-These are all the custom scenes that Dr. Kanwal has sent:
+These are all the Matterport3D Custom scene links:
 data/versioned_data/habitat_test_scenes/skokloster-castle.glb
 data/versioned_data/habitat_test_scenes/van-gogh-room.glb
 data/versioned_data/habitat_test_scenes/apartment_1.glb
