@@ -25,6 +25,18 @@
 * `IMPLEMENTATION_GUIDE.md` — Code walkthrough detailing modified core logic blocks.
 
 ---
+##  Sample Dataset Download
+
+If you wish to inspect pre-rendered dual-camera stereo outputs, camera metadata, and synchronized CSV telemetry logs without executing the simulation engine:
+
+*  **Download Sample Dataset:** [Google Drive - Argus Sample Telemetry & Stereo Frames](https://drive.google.com/file/d/1R4Zl_OjFp0CV-thyMVfrrWZQQP3tfToK/view?usp=sharing)
+
+The dataset archive contains:
+* **Stereo Imagery:** Synchronized Left/Right camera RGB PNG renders (`.png`).
+* **Camera Calibration Metadata:** Stereo camera configuration and parameter files (`.yaml`).
+* **Telemetry Logs:** Real-time CSV output containing timestamped 3D camera coordinates $(X,Y,Z)$, orientation quaternions $(w,x,y,z)$, and motor actions (`.csv`).
+
+---
 
 ##  Quick Start & Usage
 
